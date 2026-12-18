@@ -27,6 +27,12 @@ A modern browser. No package installation is needed for the template preview.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`index.html`](index.html) | Error-page markup and illustration |
+| [`style.css`](style.css) | Presentation |
+| [`script.js`](script.js) | Accompanying browser script |
+
 `index.html` defines the error screen, `style.css` handles presentation, and `script.js` is the associated browser script.
 
 ## Troubleshooting
