@@ -1,5 +1,11 @@
 # 500 Error Page
 
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Page%20template-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A standalone HTML/CSS template for a server-error screen. Preview by opening `index.html` in a browser. The template displays the message but does not set an HTTP status; configure your own server or framework to return HTTP 500 when using it as an error page.
 
 ## Files
@@ -25,8 +31,14 @@ A modern browser. No package installation is needed for the template preview.
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 If the screen looks unstyled, verify the stylesheet path and check the browser console for missing files.
+
+</details>
 
 ## Scope and limitations
 
-This template does not generate HTTP errors or diagnose their cause.
+> [!NOTE]
+> This template does not generate HTTP errors or diagnose their cause.
